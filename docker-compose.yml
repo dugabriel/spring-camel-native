@@ -14,7 +14,7 @@ services:
       resources:
         limits:
           memory: 100M
-          cpus: '0.25'
+          cpus: '0.10'
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:8080/actuator/health"]
       interval: 30s

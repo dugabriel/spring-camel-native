@@ -1,0 +1,7 @@
+[
+  ["org.apache.camel.Processor"],
+  ["org.apache.camel.Component"],
+  ["org.apache.camel.Endpoint"],
+  ["org.apache.camel.Exchange"],
+  ["org.apache.camel.Message"]
+]
